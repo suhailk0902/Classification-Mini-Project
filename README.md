@@ -1,6 +1,6 @@
 # CSC8635-Classification-Mini-Project
 
-The learning objectives of this Project are:
+The learning objectives of this Project are:-
 1. To learn about the design of machine learning analysis pipelines
 2. To understand how to select appropriate methods given the dataset type
 3. To learn how to conduct machine learning experimentation in a rigorous and effective manner
