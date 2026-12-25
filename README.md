@@ -11,7 +11,7 @@ You will be provided with two different datasets:
 1. A tabular dataset, defined as a classification problem
 2. A tabular dataset, defined as a regression problem
 
-Your job is easy to state: You should design, implement, and evaluate a range of machine learning pipelines appropriate to the nature of each dataset. Overall, we expect that you will perform a thorough investigation involving (whenever relevant) all parts of a machine learning pipeline (exploration, preprocessing, model training, model interpretation and evaluation), assessing a range of options for all parts of the pipeline and with proper hyperparameter tuning. Particular attention should be given to the justification of choices, design of fair comparisons, and avoidance of data leakage.
+Your job is easy to state: You should design, implement, and evaluate a range of machine learning pipelines appropriate to the nature of each dataset. Overall, we expect that you will perform a thorough investigation involving (whenever relevant) all parts of a machine learning pipeline (exploration, preprocessing, model training, model interpretation and evaluation), assessing a range of options for all parts of pipeline and with proper hyperparameter tuning. Particular attention should be given to the justification of choices, design of fair comparisons, and avoidance of data leakage.
 
 You are required to write a concise inline report within this Jupyter Notebook. For each dataset, the report should:
 - illustrate the overall methodology **using a flowchart**, accompanied by a brief explanation (maximum 150 words)
